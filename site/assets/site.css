@@ -35,6 +35,17 @@ footer :focus-visible { outline-color: #D9BE8C; }
 
 nav a[aria-current="page"] { border-bottom: 2px solid #B08D57; padding-bottom: 2px; }
 
+/* Texte réservé aux lecteurs d'écran (précise « Voir la fiche », « Prendre rendez-vous »…) */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* Contrastes sur le fond bleu clair #EAF2F7 (le bleu #1479AE et l'or #8C6A35 y descendent sous 4,5:1) */
+[style*="background: #EAF2F7"] a:not([style*="background"]):not([style*="color"]) { color: #0E5F8A; }
+[style*="background: #EAF2F7"] a:not([style*="background"]):not([style*="color"]):hover { color: #0A4766; }
+[style*="background: #EAF2F7"] [style*="color: #8C6A35"] { color: #7E5F2F !important; }
+
 /* Bouton menu et barre de rendez-vous : cachés sur grand écran */
 .bouton-menu, .barre-rdv { display: none; }
 
@@ -102,7 +113,8 @@ nav a[aria-current="page"] { border-bottom: 2px solid #B08D57; padding-bottom: 2
 
   /* Titres */
   h1 { font-size: 32px !important; line-height: 1.15 !important; }
-  h2 { font-size: 28px !important; padding-left: 40px !important; text-indent: -40px !important; }
+  h2[style*="font-size: 34px"], h2[style*="font-size: 40px"] { font-size: 28px !important; }
+  h2[style*="text-indent"] { padding-left: 40px !important; text-indent: -40px !important; }
   h2 > svg[width="40"] { width: 30px; margin-right: 10px !important; }
   [style*="font-size: 18px"] { font-size: 17px !important; }
 
@@ -135,6 +147,12 @@ nav a[aria-current="page"] { border-bottom: 2px solid #B08D57; padding-bottom: 2
 
   footer [style*="gap: 48px"] { gap: 32px !important; }
   footer a { display: inline-block; padding: 4px 0; }
+}
+
+/* Très petits écrans : couper les mots longs plutôt que de déborder */
+@media (max-width: 400px) {
+  body > div { overflow-wrap: break-word; }
+  h1, h2, h3, p { hyphens: auto; -webkit-hyphens: auto; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
