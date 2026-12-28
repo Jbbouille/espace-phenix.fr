@@ -11,9 +11,16 @@
   font-display: swap;
 }
 @font-face {
-  font-family: "Bodoni Moda";
-  src: url("fonts/bodoni-moda.woff2") format("woff2");
-  font-weight: 400 900;
+  font-family: "Butler";
+  src: url("fonts/butler-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Butler";
+  src: url("fonts/butler-500.woff2") format("woff2");
+  font-weight: 500;
   font-style: normal;
   font-display: swap;
 }

@@ -18,8 +18,7 @@ puis http://localhost:8080
 - `site/*.html` : les 14 pages (+ `404.html`). Les styles de la maquette sont restés en ligne dans chaque page.
 - `site/assets/site.css` : polices, focus, menu téléphone, barre « Prendre rendez-vous » et ajustements petits écrans.
 - `site/assets/site.js` : ouverture / fermeture du menu téléphone.
-- `site/assets/fonts/` : Montserrat et Bodoni Moda (SIL Open Font License), hébergées ici pour ne rien charger chez Google.
-  Bodoni Moda remplace provisoirement la police Butler.
+- `site/assets/fonts/` : Butler (CC BY-SA 4.0, crédit à garder dans les mentions légales) et Montserrat (SIL Open Font License), hébergées ici pour ne rien charger chez Google.
 - `site/images/` : photos en WebP (moins de 130 Ko chacune) ; `*-mini.webp` pour les vignettes.
   `carte.webp` : plan fixe © les contributeurs d'OpenStreetMap.
 
